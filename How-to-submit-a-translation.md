@@ -5,7 +5,7 @@ There are two ways of doing this:
 In addition to that, you have to give us the following information:
 1. Latin author (e.g. Cicero)
 2. Title of the translation (e.g. De Re Publica - Book 1, Chapter 1)
-3. Your name or nickname (will be visible below your translation)
+3. Your name or nickname (will be displayed below your translation)
 4. Source (Only necessary if you are not the author yourself)
 
 Do not submit any translations from textbook texts! These are copyright protected and it's not allowed to publish them online.

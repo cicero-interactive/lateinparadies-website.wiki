@@ -7,3 +7,5 @@ In addition to that, you have to give us the following information:
 2. Title of the translation (for example De Re Publica - Book 1, Chapter 1)
 3. Your name or nickname (will be visible below your translation)
 4. Source (Only necessary if you are not the author yourself)
+
+Do not submit any translations from textbook texts! These are copyright protected and it's not allowed to publish them online.

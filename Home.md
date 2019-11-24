@@ -1,0 +1,1 @@
+Welcome to the Lateinparadies wiki! Here we will list all the important things to know if you want to take part in the Lateinparadies development and would like to submit your own translations and improvements. This wiki will grow over time, so don't be turned off if you don't see everything explained now right away!
